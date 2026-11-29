@@ -42,7 +42,7 @@ Keep your signers and your Safe{Wallet} queue.
 ## How it works
 
 ```mermaid
-flowchart LR
+flowchart TD
     SDK["SDK<br/>prepares"] --> Attest["Forge Attest<br/>verifies"] --> Safe["Safe<br/>approves"]
     Safe --> Provider["Provider<br/>delivers"]
     Provider --> A["Chain A<br/>executes"]
