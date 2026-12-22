@@ -49,7 +49,7 @@ flowchart TD
     Provider --> B["Chain B<br/>executes"]
 ```
 
-| Repository | What it does for you |
+| Repository | What it does |
 | --- | --- |
 | [**SDK**](https://github.com/crossecute/sdk) | Simulates your calls on each destination and prepares one Safe transaction to review. |
 | [**Forge Attest**](https://github.com/crossecute/forge-attest) | Reruns the proposal script and checks that its output matches the exact Safe transaction you are asked to sign. |
@@ -80,7 +80,7 @@ Safe transaction at nonce 9 through MultiSendCallOnly
 
 ## Checked against real transactions
 
-Forge Attest answers one question a signer cannot answer by eye: is the transaction in the queue exactly what the reviewed script produces?
+Forge Attest checks that the queued transaction is exactly what the reviewed script produces. A signer cannot verify that by eye.
 
 | Case study | Result |
 | --- | --- |
