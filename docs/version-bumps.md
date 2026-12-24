@@ -83,6 +83,7 @@ publish a GitHub release on the tag.
 | `package.json`, `pnpm-lock.yaml` | The exact `@crossecute/protocol` dependency |
 | `ts/src/signedAbi.ts`, `vectors/authority.json`, `vectors/lzoft-protocol.json` | Generated: run `scripts/sync-protocol.py <protocol checkout>` |
 | `vectors/evidence.json` | Generated: run `scripts/evidence-vectors.py <protocol checkout>` |
+| `test/LzOft.t.sol`, `vectors/lzoft.json` | Only when `scripts/check-lzoft-vectors.py <protocol checkout>` fails with `factory fixture`: set `FACTORY` to the address `LzOftDeploy.predictFactory` returns for treasury `0x7ea5` and the pins in `contracts/evm/deploy/safe-guard.toml`, then run `forge test` to rewrite the vectors |
 | `README.md`, `docs/usage.md`, `docs/safe-signed-dispatch.md` | The version named in the text and the install command |
 | `docs/layerzero-oft-conduits.md` | The commit in the link to the protocol's spec |
 | `ts/test/node/history.ts` | The version in the comment |
