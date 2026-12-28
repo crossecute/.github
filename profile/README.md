@@ -13,6 +13,8 @@ Run upgrades and other admin tasks across chains from one wallet, Safe, or DAO,<
 [![SDK on npm](https://img.shields.io/npm/v/%40crossecute%2Fsdk?label=%40crossecute%2Fsdk)](https://www.npmjs.com/package/@crossecute/sdk)
 [![Forge Attest](https://github.com/crossecute/forge-attest/actions/workflows/attest.yml/badge.svg)](https://github.com/crossecute/forge-attest)
 
+**Read:** [The story behind Crossecute](https://pegahcarter.github.io/carter/articles/crossecute-story/) · [What changed when I let AI write all the code](https://pegahcarter.github.io/carter/articles/letting-ai-write-all-the-code/)
+
 [Try it](#try-it-without-a-wallet) · [Real transactions](#checked-against-real-transactions) · [Comparison](#how-it-compares) · [Engineering](#under-the-hood)
 
 ### Works with your Safe
