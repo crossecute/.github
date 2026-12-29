@@ -9,6 +9,8 @@
 
 Run upgrades and other admin tasks across chains from one wallet, Safe, or DAO,<br>without deploying a multisig on every chain.
 
+**Status:** pre-production. Nothing is deployed to mainnet, and the contracts have not had a formal audit.<br>See [what is still open](https://github.com/crossecute/protocol/blob/main/docs/todo.md) before mainnet.
+
 [![Protocol tests](https://github.com/crossecute/protocol/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/crossecute/protocol/actions/workflows/test.yml)
 [![SDK on npm](https://img.shields.io/npm/v/%40crossecute%2Fsdk?label=%40crossecute%2Fsdk)](https://www.npmjs.com/package/@crossecute/sdk)
 [![Forge Attest](https://github.com/crossecute/forge-attest/actions/workflows/attest.yml/badge.svg)](https://github.com/crossecute/forge-attest)
@@ -38,8 +40,6 @@ Keep your signers and your Safe{Wallet} queue.
 <sub>Chain coverage differs by provider. <a href="https://github.com/crossecute/protocol/blob/main/docs/operator-guide.md#message-providers">Trust assumptions for each</a></sub>
 
 </div>
-
-> **Status:** in development. [Work still open before mainnet](https://github.com/crossecute/protocol/blob/main/docs/todo.md) is tracked in the protocol repository.
 
 ## How it works
 
