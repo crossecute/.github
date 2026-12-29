@@ -9,7 +9,7 @@
 
 Run upgrades and other admin tasks across chains from one wallet, Safe, or DAO,<br>without deploying a multisig on every chain.
 
-**Status:** pre-production. Nothing is deployed to mainnet, and the contracts have not had a formal audit.<br>See [what is still open](https://github.com/crossecute/protocol/blob/main/docs/todo.md) before mainnet.
+**Status:** pre-production. Nothing is deployed to mainnet, and the contracts have not had a formal audit.<br>[Contact me](https://pegahcarter.github.io/carter/contact/) to get the protocol over the finish line.
 
 [![Protocol tests](https://github.com/crossecute/protocol/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/crossecute/protocol/actions/workflows/test.yml)
 [![SDK on npm](https://img.shields.io/npm/v/%40crossecute%2Fsdk?label=%40crossecute%2Fsdk)](https://www.npmjs.com/package/@crossecute/sdk)
